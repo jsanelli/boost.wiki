@@ -1,4 +1,4 @@
-****john@boost:~/boost$ **./bootstrap.sh**  
+john@boost:~/boost$ **./bootstrap.sh**  
 Building Boost.Build engine with toolset gcc... tools/build/src/engine/bin.linuxx86_64/b2  
 Detecting Python version... 2.7  
 Detecting Python root... /usr  
