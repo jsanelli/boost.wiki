@@ -16,4 +16,5 @@ Install git
 * fatal: cannot create directory at 'include': No space left on device  
 * Spin a VM with more disk space  
 * Resize existing appliance [Resize Virtual Machine Disk (VMDK)](https://github.com/jsanelli/boost/wiki/Resize-Virtual-Machine-Disk-(VMDK))
+* retry clone
 
