@@ -7,6 +7,6 @@ Spin up a virtual machine (VM) (guestname = boost, appliance = boost.ova) (minim
 * $ ./sshGuest  
 
 # [Get Started](https://github.com/boostorg/boost/wiki/Getting-Started) 
-clone the Super-project for modularized Boost  
+Clone the Super-project for modularized Boost  
 * $ git clone --recursive https://github.com/boostorg/boost.git (use https instead of ssh because access rights)   
 
