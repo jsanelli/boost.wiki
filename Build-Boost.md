@@ -21,4 +21,8 @@ Further information:
    - Boost.Build documentation:  
      http://www.boost.org/build/doc/html/index.html  
 
-john@boost:~/boost$./b2  
+john@boost:~/boost$**./b2**  
+...failed updating 54 targets...  
+...skipped 6 targets...  
+...updated 1739 targets...  
+john@boost:~/boost$  
