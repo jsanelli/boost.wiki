@@ -19,3 +19,6 @@ Respin VM with larger sda1
 * manually reslease and remove existing vmdk  
 * vboxmanage clonehd "temp.dvi" "boost-disk001.vmdk" --format vmdk  
 * manually add new vmdk to VM  
+* manually resize partition  
+* Filesystem      Size  Used Avail Use% Mounted on  
+*  /dev/sda1       4.8G  1.3G  3.3G  28% /  
