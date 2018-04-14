@@ -1,6 +1,6 @@
 # Choose [Boost](https://www.boost.org/)  
 
-# Prepare host  
+# Prepare Host  
 Spin up a virtual machine (VM) (guestname = boost, appliance = boost.ova) (minimal Debian stretch 9.4)  
 * $ ./import boost boost  
 * $ ./startAndGetIpAddress boost  
