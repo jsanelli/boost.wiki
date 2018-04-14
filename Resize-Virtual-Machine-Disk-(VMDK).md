@@ -13,3 +13,9 @@ Respin VM with larger sda1
 
 [Derek Molloy](http://derekmolloy.ie/resize-a-virtualbox-disk/)  
 [Tal Gimani](https://www.youtube.com/watch?v=Ujd72kRMfFM)  
+* :~/VirtualBox VMs/boost$ vboxmanage clonehd "boost-disk001.vmdk" "temp.dvi" --format vdi  
+* vboxmanage modifyhd "temp.dvi" --resize --6000  
+* manually archive existing vmdk  
+* manually reslease and remove existing vmdk  
+* vboxmanage clonehd "temp.dvi" "boost-disk001.vmdk" --format vmdk  
+* manually add new vmdk to VM  
