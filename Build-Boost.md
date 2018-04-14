@@ -2,7 +2,7 @@ john@boost:~/boost$ **./bootstrap.sh**
 Building Boost.Build engine with toolset gcc... tools/build/src/engine/bin.linuxx86_64/b2  
 Detecting Python version... 2.7  
 Detecting Python root... /usr  
-Unicode/ICU support for Boost.Regex?... not found.  
+Unicode/ICU support for Boost.Regex?... /usr  
 Generating Boost.Build configuration in project-config.jam...  
 
 Bootstrapping is done. To build, run:  
@@ -21,4 +21,4 @@ Further information:
    - Boost.Build documentation:  
      http://www.boost.org/build/doc/html/index.html  
 
-john@boost:~/boost$
+john@boost:~/boost$./b2  
