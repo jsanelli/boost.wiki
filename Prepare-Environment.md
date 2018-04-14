@@ -14,4 +14,6 @@ Install git
 * git is already installed
 * clone the Super-project for modularized Boost $ git clone --recursive https://github.com/boostorg/boost.git (use https instead of ssh because access rights)   
 * fatal: cannot create directory at 'include': No space left on device  
+* Spin a VM with more disk space  
+* Resize existing appliance [Resize Virtual Machine Disk (VMDK)](https://github.com/jsanelli/boost/wiki/Resize-Virtual-Machine-Disk-(VMDK))
 
