@@ -1,7 +1,7 @@
 Choose [Boost](https://www.boost.org/)  
 
 Spin up a virtual machine (VM) (guestname = boost, appliance = stretch.ova)  
-* $ ./import boost stretch  
+* $ ./import boost boost  
 * $ ./startAndGetIpAddress boost  
 * $ ./sshGuest  
 
