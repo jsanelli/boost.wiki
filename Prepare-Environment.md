@@ -10,7 +10,7 @@ Spin up a virtual machine (VM) (guestname = boost, appliance = boost.ova) (minim
 ### [Getting Started on Unix Variants](https://www.boost.org/doc/libs/1_67_0/more/getting_started/unix-variants.html)  
 * su -l  
 [Download version 1.67.0](https://www.boost.org/users/history/version_1_67_0.html)  
-* $ wget https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.bz2  
+* wget https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.bz2  
 
 Install to /usr/local/boost_1_67_0  
 * tar --bzip2 -xf boost_1_67_0.tar.bz2 -C /usr/local/ 
