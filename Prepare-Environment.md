@@ -5,7 +5,8 @@ Spin up a virtual machine (VM) (guestname = boost, appliance = boost.ova) (minim
 * $ ./import boost boost  
 * $ ./startAndGetIpAddress boost  
 * $ ./sshGuest  
-## [Install International Components for Unicode (ICU)](http://www.linuxfromscratch.org/blfs/view/svn/general/icu.html)
+
+### [Install International Components for Unicode (ICU)](http://www.linuxfromscratch.org/blfs/view/svn/general/icu.html)
 
 ### [Getting Started on Unix Variants](https://www.boost.org/doc/libs/1_67_0/more/getting_started/unix-variants.html)  
 * su -l  
