@@ -1,1 +1,1 @@
-Copy example.cpp  
+[Try simple example](https://github.com/jsanelli/boost/tree/master/example)  
