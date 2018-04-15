@@ -14,3 +14,5 @@ Install to /usr/local/boost_1_67_0
 * su -  
 * tar --bzip2 -xf boost_1_67_0.tar.bz2 -C /usr/local/ 
 * rm boost_1_67_0.tar.bz2  
+* ln -s /user/local/boost_1_67_0/boost /usr/local/boost  
+* exit  
