@@ -15,7 +15,7 @@ Spin up a virtual machine (VM) (guestname = boost, appliance = boost.ova) (minim
 Install to /usr/local/boost_1_67_0  
 * tar --bzip2 -xf boost_1_67_0.tar.bz2 -C /usr/local/ 
 * rm boost_1_67_0.tar.bz2  
-* exit  
 * cd /usr/local/boost_1_67_0  
 * ./bootstrap.sh  
 * ./b2 install  
+* exit  
