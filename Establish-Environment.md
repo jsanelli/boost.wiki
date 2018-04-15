@@ -19,5 +19,5 @@ Install to /usr/local/boost_1_67_0
 * cd /usr/local/boost_1_67_0  
 * [Bootstrap Boost.Build](https://github.com/jsanelli/boost/wiki/Bootstrap-Boost.Build)  
 * [Build Boost](https://github.com/jsanelli/boost/wiki/Build-Boost)  
-* Run bjam ./bjam install  
+* Run bjam ./bjam install --/usr/local  
 * exit  
