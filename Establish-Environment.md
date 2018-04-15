@@ -17,6 +17,6 @@ Install to /usr/local/boost_1_67_0
 * tar --bzip2 -xf boost_1_67_0.tar.bz2 -C /usr/local/ 
 * rm boost_1_67_0.tar.bz2  
 * cd /usr/local/boost_1_67_0  
-* ./bootstrap.sh  
+* [Bootstrap Boost.Build](https://github.com/jsanelli/boost/wiki/Bootstrap-Boost.Build)  
 * ./b2 install  
 * exit  
