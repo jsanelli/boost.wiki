@@ -6,8 +6,11 @@ Spin up a virtual machine (VM) (guestname = boost, appliance = boost.ova) (minim
 * $ ./startAndGetIpAddress boost  
 * $ ./sshGuest  
 
-### [Get Started](https://github.com/boostorg/boost/wiki/Getting-Started)  
-Clone the [Super-project for modularized Boost](https://github.com/boostorg/boost)  
-* $ git clone --recursive git@github.com:boostorg/boost.git  
- 
-### [Install International Components for Unicode (ICU)](http://www.linuxfromscratch.org/blfs/view/svn/general/icu.html)  
+### [Getting Started on Unix Variants](https://www.boost.org/doc/libs/1_67_0/more/getting_started/unix-variants.html)  
+[Download version 1.67.0](https://www.boost.org/users/history/version_1_67_0.html)  
+* $ wget https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.bz2  
+
+Install to /usr/local/boost_1_67_0  
+* su -  
+* tar --bzip2 -xf boost_1_67_0.tar.bz2 -C /usr/local/ 
+* rm boost_1_67_0.tar.bz2  
